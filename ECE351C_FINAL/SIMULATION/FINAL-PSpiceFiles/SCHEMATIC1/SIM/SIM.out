@@ -1,0 +1,182 @@
+
+**** 05/07/26 16:54:54 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-SIM"  [ C:\Users\23065\Desktop\final-pspicefiles\schematic1\sim.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "SIM.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 10us 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source FINAL
+V_V1         AUDIO_IN 0  AC 150mV
++SIN 0 150mV 1k 0 0 0
+V_V2         VCC 0 9Vdc
+R_R1         N00387 STAGE2_OUT  4.7k TC=0,0 
+R_R2         0 N00387  1.259k TC=0,0 
+R_R3         N00506 VCC  470 TC=0,0 
+R_R4         0 N00637  22 TC=0,0 
+R_R6         N02013 STAGE2_OUT  3.3 TC=0,0 
+R_R5         STAGE2_OUT N02088  3.3 TC=0,0 
+R_R7         0 SPEAKER_OUT  8 TC=0,0 
+C_C1         AUDIO_IN N00387  10uF  TC=0,0 
+C_C2         STAGE2_OUT SPEAKER_OUT  1200uF  TC=0,0 
+D_D1         N00506 N02146 D1N4001 
+D_D2         N02146 N00485 D1N4001 
+Q_Q1         N00485 N00387 N00637 Q2N3904
+Q_Q2         VCC N00506 N02088 Q2N3904
+Q_Q3         0 N00485 N02013 Q2N3906
+
+**** RESUMING SIM.cir ****
+.END
+
+**** 05/07/26 16:54:54 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-SIM"  [ C:\Users\23065\Desktop\final-pspicefiles\schematic1\sim.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               D1N4001         
+          IS   14.110000E-09 
+           N    1.984        
+         IKF   94.81         
+          BV   75            
+         IBV   10.000000E-06 
+          RS     .03389      
+          TT    5.700000E-06 
+         CJO   25.890000E-12 
+          VJ     .3245       
+           M     .44         
+
+
+**** 05/07/26 16:54:54 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-SIM"  [ C:\Users\23065\Desktop\final-pspicefiles\schematic1\sim.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               Q2N3904         Q2N3906         
+               NPN             PNP             
+       LEVEL    1               1            
+          IS    6.734000E-15    1.410000E-15 
+          BF  416.4           180.7          
+          NF    1               1            
+         VAF   74.03           18.7          
+         IKF     .06678          .08         
+         ISE    6.734000E-15                 
+          NE    1.259                        
+          BR     .7371          4.977        
+          NR    1               1            
+         ISS    0               0            
+          RB   10              10            
+          RE    0               0            
+          RC    1               2.5          
+         CJE    4.493000E-12    8.063000E-12 
+         VJE     .75             .75         
+         MJE     .2593           .3677       
+         CJC    3.638000E-12    9.728000E-12 
+         VJC     .75             .75         
+         MJC     .3085           .5776       
+        XCJC    1               1            
+         CJS    0               0            
+         VJS     .75             .75         
+          TF  301.200000E-12  179.300000E-12 
+         XTF    2               6            
+         VTF    4               4            
+         ITF     .4              .4          
+          TR  239.500000E-09   33.420000E-09 
+         XTB    1.5             1.5          
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.2          
+           D     .87             .52         
+
+
+**** 05/07/26 16:54:54 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-SIM"  [ C:\Users\23065\Desktop\final-pspicefiles\schematic1\sim.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  VCC)    9.0000  (N00387)     .9019 (N00485)    3.8133 (N00506)    5.1751     
+
+(N00637)     .1800 (N02013)    4.4979 (N02088)    4.5040 (N02146)    4.4942     
+
+(AUDIO_IN)    0.0000                  (STAGE2_OUT)    4.4997                    
+
+(SPEAKER_OUT)    0.0000               
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         0.000E+00
+    V_V2        -9.426E-03
+
+    TOTAL POWER DISSIPATION   8.48E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 05/07/26 16:54:54 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-SIM"  [ C:\Users\23065\Desktop\final-pspicefiles\schematic1\sim.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .08
+

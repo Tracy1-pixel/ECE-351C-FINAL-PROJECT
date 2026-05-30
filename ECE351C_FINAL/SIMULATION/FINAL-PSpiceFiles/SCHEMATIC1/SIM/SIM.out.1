@@ -1,0 +1,71 @@
+
+**** 05/05/26 16:12:39 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-SIM"  [ C:\Users\23065\Desktop\FINAL-PSpiceFiles\SCHEMATIC1\SIM.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "SIM.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source FINAL
+Q_Q1         STAGE 1 OUT N00387 N00637 Q2N3904
+--------------------------------$
+ERROR(ORPSIM-16147): Invalid parameter
+Q_Q3         0 STAGE 1 OUT N01696 Q2N3906
+---------------------------$
+ERROR(ORPSIM-16147): Invalid parameter
+Q_Q2         VCC N00506 N00534 Q2N3904
+V_V1         AUDIO IN 0  AC 150mV
++SIN 0 150mV 1k 0 0 0
+V_V2         VCC 0 9Vdc
+R_R1         N00387 STAGE 2 OUT  4.7k TC=0,0 
+----------------------------$
+ERROR(ORPSIM-16015): Unknown parameter.
+R_R2         0 N00387  1.259k TC=0,0 
+R_R3         N00506 VCC  470 TC=0,0 
+R_R4         0 N00637  22 TC=0,0 
+R_R6         N01696 STAGE 2 OUT  3.3 TC=0,0 
+----------------------------$
+ERROR(ORPSIM-16015): Unknown parameter.
+R_R5         STAGE 2 OUT N00534  3.3 TC=0,0 
+-------------------------$
+ERROR(ORPSIM-16152): Invalid number: Error while converting token 'N00534' to double value. Token can be a constant or expression
+R_R7         0 SPEAKER OUT  8 TC=0,0 
+C_C1         AUDIO IN N00387  10uF  TC=0,0 
+C_C2         STAGE 2 OUT SPEAKER OUT  1200uF  TC=0,0 
+-------------------------$
+ERROR(ORPSIM-16152): Invalid number: Error while converting token 'SPEAKER' to double value. Token can be a constant or expression
+D_D1         N00506 STAGE 2 OUT D1N4001 
+----------------------------$
+ERROR(ORPSIM-16147): Invalid parameter
+D_D2         STAGE 2 OUT STAGE 1 OUT D1N4001 
+-------------------------$
+ERROR(ORPSIM-16147): Invalid parameter
+
+**** RESUMING SIM.cir ****
+.END
+
+WARNING(ORPSIM-15220): Error in opening Alias File : C:\Users\23065\Desktop\FINAL-PSpiceFiles\SCHEMATIC1\SCHEMATIC1.als
+
