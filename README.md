@@ -1,6 +1,6 @@
 # ECE-351C-FINAL-PROJECT
 # ECE 351C Audio Power Amplifier Project
-# The pdf files are the resentation. The data and simulation are in the file.
+# The pdf files are the resentation. The data and simulation are in the file. The mp4 video is the demo video.
 
 ## Project Overview
 
